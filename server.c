@@ -29,10 +29,10 @@
 #endif
 
 /* ================= EDIT THIS PART ================= */
-#define 
+#define TEAM_NAME "Dhruv Nagar"
 static const char *MEMBERS[][2] = {
     /* { "Member name",   "Scholar number" }, */
-    {"Dhruv Nagar",   "26U010063"},
+    {"Dhruv Nagar", "26U010063"}
 };
 /* ================================================== */
 
