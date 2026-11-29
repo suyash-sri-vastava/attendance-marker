@@ -29,7 +29,7 @@
 #endif
 
 /* ================= EDIT THIS PART ================= */
-#define TEAM_NAME
+#define 
 static const char *MEMBERS[][2] = {
     /* { "Member name",   "Scholar number" }, */
     {"Dhruv Nagar",   "26U010063"},
